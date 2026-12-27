@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Iglesia Cristiana Visión Salvadora Inc. en Ingenio Arriba, Santiago Oeste. Horarios de cultos, ministerios, doctrina, oración y ubicación.">
+  <title>Iglesia Cristiana Visión Salvadora Inc. | Santiago Oeste</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#top" aria-label="Inicio - Visión Salvadora">
+          <img class="brand-logo" src="circ.jpg" alt="Logo ICVS" width="46" height="46">
+          <span class="brand-text">
+            <strong>Visión Salvadora</strong>
+            <small>Santiago Oeste · RD</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <a href="#cultos">Cultos</a>
+          <a href="#visita">Visítenos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#creemos">Creemos</a>
+          <a href="#ministerios">Ministerios</a>
+          <a href="#anuncios">Anuncios</a>
+          <a href="#ensenanzas">Enseñanzas</a>
+          <a href="#oracion">Oración</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Carril superior de transmisiones (datos en transmisiones.js) -->
+    <div class="live-strip" aria-label="Transmisiones recientes y en vivo">
+      <div class="wrap live-strip-inner">
+        <span class="live-strip-label">Transmisiones</span>
+        <div class="live-rail" id="transmisionesRail" data-transmisiones-rail></div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-logo-frame reveal">
+          <img src="rect.png" alt="Iglesia Cristiana Visión Salvadora Inc.">
+        </div>
+        <h1 class="sr-only">Iglesia Cristiana Visión Salvadora Inc.</h1>
+        <p class="hero-kicker reveal">Ingenio Arriba · Santiago Oeste</p>
+        <p class="hero-lead reveal">
+          Le esperamos este domingo a las 9:00 de la mañana. Hay un lugar para usted y para su familia.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#cultos">Ver horarios</a>
+          <a class="btn btn-gold" href="https://wa.me/18296415109" target="_blank" rel="noopener">Escríbanos por WhatsApp</a>
+          <a class="btn btn-ghost" href="#contacto">Cómo llegar</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <strong>9:00 a. m.</strong>
+            <span>Domingo de celebración</span>
+          </div>
+          <div class="stat">
+            <strong>3er Nivel</strong>
+            <span>Frente a Coraasan</span>
+          </div>
+          <div class="stat">
+            <strong>Apocalipsis 1:8</strong>
+            <span>Cobertura ministerial</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="cultos" class="sec">
+      <div class="wrap">
+        <p class="eti reveal">Le esperamos</p>
+        <h2 class="tit reveal">Cultos y reuniones</h2>
+        <p class="sub reveal">Venga tal como es. Será una alegría recibirle.</p>
+
+        <div class="grid-4 stagger">
+          <article class="card accent-navy reveal">
+            <span class="badge">Principal</span>
+            <p class="dia">Domingo</p>
+            <p class="hora">9:00 a. m.</p>
+            <p class="desc">Culto de celebración y predicación de la Palabra.</p>
+          </article>
+          <article class="card accent-rojo reveal">
+            <span class="badge">Estudio</span>
+            <p class="dia">Miércoles</p>
+            <p class="hora">7:30 p. m.</p>
+            <p class="desc">Noche de Respuestas: la Biblia responde a la vida.</p>
+          </article>
+          <article class="card accent-oro reveal">
+            <span class="badge">Clamor</span>
+            <p class="dia">Jueves</p>
+            <p class="hora">7:30 a 8:30 p. m.</p>
+            <p class="desc">Intercesión. La iglesia abre sus puertas para orar por usted.</p>
+          </article>
+          <article class="card accent-navy reveal">
+            <span class="badge">Infantil</span>
+            <p class="dia">Sábado</p>
+            <p class="hora">5:00 a 6:00 p. m.</p>
+            <p class="desc">Ivis Kids: enseñanza bíblica para los niños.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="visita" class="sec sec-navy">
+      <div class="wrap">
+        <p class="eti eti-gold reveal">¿Es su primera vez?</p>
+        <h2 class="tit tit-light reveal">Así es su primera visita</h2>
+        <p class="sub sub-light reveal">No necesita conocer a nadie. Le estaremos esperando.</p>
+
+        <div class="grid-3 stagger">
+          <article class="glass-card reveal">
+            <p class="step-num">01</p>
+            <h3 class="step-title">Llegue al tercer nivel</h3>
+            <p class="desc-light">Estamos en la Av. Germán Sánchez, esquina 8, frente a Coraasan, Ingenio Arriba.</p>
+          </article>
+          <article class="glass-card reveal">
+            <p class="step-num">02</p>
+            <h3 class="step-title">Le recibimos en la puerta</h3>
+            <p class="desc-light">Un hermano o una hermana le dará la bienvenida y le ayudará a ubicarse.</p>
+          </article>
+          <article class="glass-card reveal">
+            <p class="step-num">03</p>
+            <h3 class="step-title">¿Necesita ayuda para llegar?</h3>
+            <p class="desc-light">Escríbanos y con gusto le orientamos.</p>
+            <a class="btn btn-gold btn-sm" href="https://wa.me/18296415109?text=Hola%2C%20quisiera%20visitar%20la%20iglesia%20y%20necesito%20ayuda%20para%20llegar." target="_blank" rel="noopener">Pedir indicaciones</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="sec sec-alt">
+      <div class="wrap">
+        <div class="reveal nosotros-intro">
+          <p class="eti">Quiénes somos</p>
+          <h2 class="tit">Una iglesia con visión</h2>
+          <p class="lead-p">
+            La Iglesia Cristiana Visión Salvadora es una congregación evangélica de Santiago de los Caballeros. Creemos en el poder de la oración, en la enseñanza fiel de la Biblia y en el amor que se vive en familia.
+          </p>
+          <div class="cobertura">
+            <img src="apoc.png" alt="Logo Ministerio Apocalipsis 1:8 INC" width="84" height="84">
+            <p>Caminamos bajo la cobertura espiritual del <strong>Ministerio Apocalipsis 1:8 INC</strong>.</p>
+          </div>
+          <div class="mission-box">
+            <p class="eti">Nuestra misión</p>
+            <p class="mission-text">
+              Predicar las buenas nuevas del evangelio del reino de Dios a toda persona; para luego afirmar, consolidar, alimentar, sanar, equipar y restaurar a cada individuo que ha conocido a Jesús, para que sirva en la obra del ministerio y en el reino de Dios.
+            </p>
+          </div>
+        </div>
+
+        <article class="card pastor-card-wide reveal">
+          <div class="pastor-photo-wide">
+            <img src="pastores.png" alt="Pastor Luis Friman y Pastora Judith Friman">
+          </div>
+          <div class="pastor-bio">
+            <p class="eti">Conozca a nuestros pastores</p>
+            <h3 class="pastor-name">Pastor Luis Friman</h3>
+            <h3 class="pastor-name pastor-name-last">Pastora Judith Friman</h3>
+            <p class="pastor-text">
+              Luis y Judith Friman son esposos y sirven juntos al frente de la Iglesia Cristiana Visión Salvadora. Él, fundador de la iglesia y educador de profesión, enseña la Biblia con palabras sencillas y ejemplos de la vida diaria. Ella dirige la adoración y acompaña de cerca a las mujeres de la congregación. Juntos quieren que usted y su familia encuentren un lugar en la casa de Papá Dios.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="creemos" class="sec">
+      <div class="wrap">
+        <div class="credo-head reveal">
+          <div>
+            <p class="eti">Nuestra fe</p>
+            <h2 class="tit">En qué creemos</h2>
+            <p class="sub">
+              Humildes ante la grandeza de Dios y llenos de gratitud por su amor inagotable, nosotros, la comunidad de la Iglesia Cristiana Visión Salvadora, proclamamos con fervor nuestra fe en las verdades eternas reveladas en la Santa Biblia. Este credo es la expresión viva de nuestra convicción inquebrantable y sirve como guía para nuestras vidas, acciones y anhelos.
+            </p>
+          </div>
+          <div class="credo-controls">
+            <button class="btn btn-outline btn-sm" type="button" id="expandAllBtn">Expandir todo</button>
+            <button class="btn btn-outline btn-sm" type="button" id="collapseAllBtn">Contraer todo</button>
+          </div>
+        </div>
+
+        <div class="accordion" id="credoAccordion">
+          <details class="acc-item">
+            <summary><span class="n">1</span><span>Dios</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos en un solo Dios, eterno y todopoderoso, Creador de todo, que existe en tres personas: Padre, Hijo y Espíritu Santo.<span class="ref">Deuteronomio 6:4 · Mateo 28:19</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">2</span><span>Jesucristo</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que Jesucristo es el Hijo de Dios hecho hombre, nacido de la virgen María. Vivió sin pecado, murió en la cruz por nuestros pecados, resucitó al tercer día y ascendió al cielo.<span class="ref">Juan 1:1-14 · 1 Corintios 15:1-4</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">3</span><span>El Espíritu Santo</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos en el Espíritu Santo, el Consolador, que nos convence de pecado, nos da poder para vivir una vida santa y nos ayuda a comprender las Escrituras.<span class="ref">Juan 14:16-17 · Hechos 1:8</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">4</span><span>La salvación</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que la salvación es un regalo de Dios por su gracia, que se recibe por el arrepentimiento y la fe en Jesucristo, y que nos hace nuevas criaturas.<span class="ref">Efesios 2:8-9 · 2 Corintios 5:17</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">5</span><span>La Biblia</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que la Biblia es la Palabra inspirada de Dios y la autoridad suprema para nuestra fe y nuestra vida.<span class="ref">2 Timoteo 3:16-17</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">6</span><span>La iglesia</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que la iglesia es el cuerpo de Cristo, llamada a ser santa, a predicar el evangelio y a vivir en comunión, enseñanza, adoración y servicio.<span class="ref">Hechos 2:42-47 · Mateo 28:19-20</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">7</span><span>Los sacramentos</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos en el bautismo por inmersión, mandato de Cristo para todo creyente, y en la Santa Cena, memoria de su muerte y resurrección.<span class="ref">Mateo 28:19 · Mateo 26:26-28</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">8</span><span>Los últimos tiempos</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que Jesucristo volverá en gloria, que los muertos resucitarán para el juicio y que hay vida eterna con Dios para quienes creen en Él.<span class="ref">Hechos 1:11 · Juan 5:28-29</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">9</span><span>La vida cristiana</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que el cristiano está llamado a una vida santa: amar a Dios y al prójimo, orar, leer la Biblia cada día y servir en la iglesia con sus dones.<span class="ref">Mateo 22:37-40 · 1 Pedro 1:15-16</span></li>
+            </ul></div>
+          </details>
+
+          <details class="acc-item">
+            <summary><span class="n">10</span><span>La misión</span><i class="chev" aria-hidden="true"></i></summary>
+            <div class="acc-panel"><ul>
+              <li>Creemos que nuestra misión es anunciar el evangelio a todas las personas, hacer discípulos y servir a los necesitados con la compasión de Cristo.<span class="ref">Mateo 28:19-20 · Mateo 25:35-40</span></li>
+            </ul></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="ministerios" class="sec sec-alt">
+      <div class="wrap">
+        <p class="eti reveal">Servimos juntos</p>
+        <h2 class="tit reveal">Ministerios</h2>
+        <p class="sub reveal">Espacios para crecer en la fe en cada etapa de la vida.</p>
+
+        <div class="grid-3 stagger">
+          <article class="card min-card reveal">
+            <div class="kids-logo"><img src="kids.png" alt="Logo Ivis Kids"></div>
+            <h3 class="mt">Ivis Kids</h3>
+            <p class="desc">Ministerio infantil. Sábados de 5:00 a 6:00 p. m.</p>
+            <p class="lema">“Niños con visión, futuro con propósito.”</p>
+          </article>
+          <article class="card min-card reveal">
+            <div class="ico ico-navy">J</div>
+            <h3 class="mt">JOVIS</h3>
+            <p class="desc">Jóvenes Visión Salvadora. Salmos 27:4.</p>
+            <p class="lema">“Pasión por su Presencia.”</p>
+          </article>
+          <article class="card min-card reveal">
+            <div class="ico ico-oro">♪</div>
+            <h3 class="mt">Adoración y danza</h3>
+            <p class="desc">Un equipo que guía a la congregación a la presencia de Dios en cada culto.</p>
+          </article>
+          <article class="card min-card reveal">
+            <div class="ico ico-rojo">✦</div>
+            <h3 class="mt">Intercesión</h3>
+            <p class="desc">Hermanas que oran cada jueves por la iglesia, el sector y por quien lo necesite.</p>
+          </article>
+          <article class="card min-card reveal">
+            <div class="ico ico-navy">♥</div>
+            <h3 class="mt">Manos de Bendición</h3>
+            <p class="desc">Servicio y ayuda a quienes más lo necesitan.</p>
+          </article>
+          <article class="card min-card reveal">
+            <div class="ico ico-oro">B</div>
+            <h3 class="mt">Discipulado</h3>
+            <p class="desc">Curso “Fundamentos de la Fe” para nuevos creyentes y bautizados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Anuncios (datos y desplazamiento en anuncios.js) -->
+    <section id="anuncios" class="sec">
+      <div class="wrap">
+        <div class="credo-head reveal">
+          <div>
+            <p class="eti">Avisos de la congregación</p>
+            <h2 class="tit">Anuncios</h2>
+            <p class="sub">Actividades especiales, convocatorias y recordatorios de la iglesia.</p>
+          </div>
+          <div class="credo-controls" aria-label="Controles de anuncios">
+            <button class="btn btn-outline btn-sm" type="button" id="anuncioPrevBtn" aria-label="Anuncio anterior">←</button>
+            <button class="btn btn-outline btn-sm" type="button" id="anuncioNextBtn" aria-label="Siguiente anuncio">→</button>
+          </div>
+        </div>
+
+        <div class="anuncios-viewport reveal" id="anunciosViewport" data-anuncios-container></div>
+        <div class="anuncios-dots" id="anunciosDots" aria-label="Indicadores de anuncios"></div>
+      </div>
+    </section>
+
+    <!-- Sección de Enseñanzas (datos y desplazamiento en ensenanzas.js) -->
+    <section id="ensenanzas" class="sec sec-alt">
+      <div class="wrap">
+        <div class="credo-head reveal">
+          <div>
+            <p class="eti">Palabra y estudio</p>
+            <h2 class="tit">Nuestras Enseñanzas</h2>
+            <p class="sub">Mensajes, series bíblicas y videos de nuestro canal de YouTube.</p>
+          </div>
+          <div class="credo-controls" aria-label="Controles de enseñanzas">
+            <button class="btn btn-outline btn-sm" type="button" id="ensenanzaPrevBtn" aria-label="Enseñanza anterior">←</button>
+            <button class="btn btn-outline btn-sm" type="button" id="ensenanzaNextBtn" aria-label="Siguiente enseñanza">→</button>
+          </div>
+        </div>
+
+        <div class="anuncios-viewport reveal" id="ensenanzasViewport" data-ensenanzas-container></div>
+        <div class="anuncios-dots" id="ensenanzasDots" aria-label="Indicadores de enseñanzas"></div>
+      </div>
+    </section>
+
+    <section id="oracion" class="sec">
+      <div class="wrap grid-2">
+        <article class="card accent-rojo reveal">
+          <p class="eti">Oramos por usted</p>
+          <h2 class="mt-lg">¿Necesita oración?</h2>
+          <p class="desc-lg">
+            Envíenos su petición por WhatsApp o venga cada jueves de 7:30 a 8:30 p. m. para que nuestras intercesoras oren por usted.
+          </p>
+          <form class="prayer-form" id="prayerForm">
+            <label class="sr-only" for="prayerName">Su nombre (opcional)</label>
+            <input id="prayerName" type="text" placeholder="Su nombre (opcional)">
+            <label class="sr-only" for="prayerText">Motivo de oración</label>
+            <textarea id="prayerText" rows="3" placeholder="Escriba aquí su petición de oración..." required></textarea>
+            <button class="btn btn-primary" type="submit">Enviar petición por WhatsApp</button>
+          </form>
+        </article>
+
+        <article class="card accent-oro reveal">
+          <p class="eti">Prédicas y comunidad</p>
+          <h2 class="mt-lg">Escuche la Palabra</h2>
+          <p class="desc-lg">
+            Explore nuestras redes sociales para ver transmisiones, mensajes y momentos de la congregación.
+          </p>
+
+          <div class="social-tabs" role="tablist" aria-label="Redes sociales">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-social="facebook">Facebook</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="instagram">Instagram</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="tiktok">TikTok</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="youtube">YouTube</button>
+          </div>
+
+          <div class="social-preview" id="socialPreview"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="sec sec-navy">
+      <div class="wrap">
+        <p class="eti eti-gold reveal">Encuéntrenos</p>
+        <h2 class="tit tit-light reveal">Contacto y ubicación</h2>
+        <p class="sub sub-light reveal">Escríbanos o visítenos. Con gusto le atenderemos.</p>
+
+        <div class="contact-layout">
+          <div class="map-box reveal">
+            <div class="map-toolbar">
+              <span>Av. Germán Sánchez, esq. 8 · Tercer nivel</span>
+              <a class="btn btn-gold btn-xs" href="https://maps.app.goo.gl/yQbLw7fYxZEA3H8c8" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            </div>
+            <iframe
+              title="Mapa de Iglesia Cristiana Visión Salvadora"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-70.742%2C19.455%2C-70.715%2C19.475&layer=mapnik">
+            </iframe>
+          </div>
+
+          <div class="contact-cards reveal">
+            <div class="glass-card">
+              <p class="cl">Dirección</p>
+              <p class="cv">Av. Germán Sánchez, esq. 8, Ingenio Arriba, frente a Coraasan, tercer nivel</p>
+              <p class="desc-light">Santiago Oeste, República Dominicana</p>
+              <div class="btn-row">
+                <a class="btn btn-primary btn-sm" href="https://maps.app.goo.gl/yQbLw7fYxZEA3H8c8" target="_blank" rel="noopener">Ver en el mapa</a>
+                <button class="btn btn-ghost btn-sm" type="button" data-copy="Av. Germán Sánchez, esq. 8, Ingenio Arriba, frente a Coraasan, tercer nivel, Santiago Oeste, RD">Copiar dirección</button>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <p class="cl">Teléfono y WhatsApp</p>
+              <p class="cv">829-641-5109</p>
+              <div class="btn-row">
+                <a class="btn btn-gold btn-sm" href="https://wa.me/18296415109" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+                <button class="btn btn-ghost btn-sm" type="button" data-copy="829-641-5109">Copiar número</button>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <p class="cl">Redes sociales</p>
+              <div class="social-links-list">
+                <a href="https://www.facebook.com/share/195m8aiZbx/" target="_blank" rel="noopener">Facebook →</a>
+                <a href="https://www.instagram.com/vision_salvadora/" target="_blank" rel="noopener">Instagram · @vision_salvadora →</a>
+                <a href="https://www.tiktok.com/@iglesia.vision.salvadora" target="_blank" rel="noopener">TikTok · @iglesia.vision.salvadora →</a>
+                <a href="https://www.youtube.com/@iglesiacristianavisionsalvador" target="_blank" rel="noopener">YouTube · @iglesiacristianavisionsalvador →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-logos">
+        <img src="circ.jpg" alt="Logo ICVS" width="56" height="56">
+        <img src="apoc.png" alt="Logo Ministerio Apocalipsis 1:8" width="56" height="56">
+      </div>
+      <p class="footer-title">Iglesia Cristiana Visión Salvadora Inc.</p>
+      <p class="footer-sub">Ministerio Apocalipsis 1:8 · Santiago, R. D.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="firebase-config.js" defer></script>
+  <script src="transmisiones.js" defer></script>
+  <script src="anuncios.js" defer></script>
+  <script src="ensenanzas.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
