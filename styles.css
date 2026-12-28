@@ -312,6 +312,7 @@ a { color: inherit; }
 .accent-navy { border-top: 5px solid var(--navy); }
 .accent-rojo { border-top: 5px solid var(--rojo); }
 .accent-oro { border-top: 5px solid var(--oro); }
+.social-band { margin-top: 28px; }
 
 .badge {
   display: inline-block; font-size: 11px; font-weight: 800;

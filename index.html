@@ -359,11 +359,28 @@
 
         <div class="anuncios-viewport reveal" id="ensenanzasViewport" data-ensenanzas-container></div>
         <div class="anuncios-dots" id="ensenanzasDots" aria-label="Indicadores de enseñanzas"></div>
+
+        <article class="card accent-oro reveal social-band">
+          <p class="eti">Prédicas y comunidad</p>
+          <h3 class="mt-lg">Escuche la Palabra</h3>
+          <p class="desc-lg">
+            Explore nuestras redes sociales para ver transmisiones, mensajes y momentos de la congregación.
+          </p>
+
+          <div class="social-tabs" role="tablist" aria-label="Redes sociales">
+            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-social="facebook">Facebook</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="instagram">Instagram</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="tiktok">TikTok</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="youtube">YouTube</button>
+          </div>
+
+          <div class="social-preview" id="socialPreview"></div>
+        </article>
       </div>
     </section>
 
     <section id="oracion" class="sec">
-      <div class="wrap grid-2">
+      <div class="wrap">
         <article class="card accent-rojo reveal">
           <p class="eti">Oramos por usted</p>
           <h2 class="mt-lg">¿Necesita oración?</h2>
@@ -377,23 +394,6 @@
             <textarea id="prayerText" rows="3" placeholder="Escriba aquí su petición de oración..." required></textarea>
             <button class="btn btn-primary" type="submit">Enviar petición por WhatsApp</button>
           </form>
-        </article>
-
-        <article class="card accent-oro reveal">
-          <p class="eti">Prédicas y comunidad</p>
-          <h2 class="mt-lg">Escuche la Palabra</h2>
-          <p class="desc-lg">
-            Explore nuestras redes sociales para ver transmisiones, mensajes y momentos de la congregación.
-          </p>
-
-          <div class="social-tabs" role="tablist" aria-label="Redes sociales">
-            <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-social="facebook">Facebook</button>
-            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="instagram">Instagram</button>
-            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="tiktok">TikTok</button>
-            <button class="tab-btn" type="button" role="tab" aria-selected="false" data-social="youtube">YouTube</button>
-          </div>
-
-          <div class="social-preview" id="socialPreview"></div>
         </article>
       </div>
     </section>
